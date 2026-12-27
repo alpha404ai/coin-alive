@@ -36,4 +36,4 @@ Bitcoin is a special case: people hold it, they don't use it as an app.
 
 Then ask Claude: *"Coin: [COIN]. In 4 short lines: what does it sell and who pays, what does a holder get, what must be true for the price to double, what is left if nobody talks about it for a year. If you don't know, say so."*
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
